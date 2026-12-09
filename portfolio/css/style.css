@@ -250,37 +250,6 @@ nav a:hover, footer a:hover {
     }
 }
 
-/* CELULAR */
-/* Essas configurações são aplicadas quando a largura da tela é de até 768 pixels. */
-@media (max-width: 768px) {
-    /* Permite que os elementos do cabeçalho e rodapé se reorganizem em telas menores. */
-    header, footer {
-        flex-wrap: wrap;
-        justify-content: center;
-    }
-
-    /* Centraliza os links do menu e permite que eles ocupem mais de uma linha. */
-    nav {
-        flex-wrap: wrap;
-        justify-content: center;
-    }
-
-    /* Coloca o texto e a foto um embaixo do outro no celular. */
-    .sobre {
-        grid-template-columns: 1fr;
-    }
-
-    /* Reduz o tamanho máximo da foto em telas menores. */
-    .foto-volei {
-        max-width: 230px;
-    }
-
-    /* Muda os contatos para duas colunas no celular. */
-    .contatos {
-        grid-template-columns: 1fr 1fr;
-    }
-}
-
 /* IMPRESSÃO */
 /* Define como o portfólio deve aparecer quando for impresso ou salvo em PDF. */
 @media print {
