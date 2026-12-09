@@ -1,0 +1,264 @@
+
+/* CONFIGURAÇÃO GERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #070a0e;
+    color: white;
+    font-family: 'Space Grotesk', sans-serif;
+}
+
+section {
+    padding: 60px 10%;
+}
+
+p {
+    color: #aab9c3;
+    line-height: 1.7;
+    margin-bottom: 15px;
+    max-width: 650px;
+}
+
+h2, h3 {
+    font-family: 'Orbitron', sans-serif;
+}
+
+h2 {
+    font-size: 30px;
+    margin: 25px 0;
+}
+
+h2 span {
+    color: #39dfff;
+}
+
+.numero, .legenda {
+    color: #39dfff;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+/* MENU */
+header, footer {
+    background: #090e14;
+    padding: 15px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo {
+    width: 100px;
+    height: 45px;
+    object-fit: contain;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+}
+
+nav a, footer a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover, footer a:hover {
+    color: #39dfff;
+}
+
+.status {
+    color: #39dfff;
+    font-size: 10px;
+}
+
+/* APRESENTAÇÃO */
+#inicio {
+    min-height: 550px;
+    display: flex;
+    align-items: center;
+    background: radial-gradient(circle at 80% 40%, #153e50, transparent 40%), #070a0e;
+    animation: entrada 1s;
+}
+
+.inicio-texto {
+    width: 100%;
+}
+
+.nomes {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    max-width: 750px;
+    margin: 20px 0;
+}
+
+.nomes img {
+    width: 48%;
+    height: auto;
+    object-fit: contain;
+}
+
+.botao {
+    display: inline-block;
+    padding: 12px 20px;
+    margin-top: 15px;
+    background: #39dfff;
+    color: #070a0e;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.botao:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+/* SOBRE MIM */
+.bloco {
+    background: #0d151d;
+    border-top: 1px solid #263642;
+    border-bottom: 1px solid #263642;
+}
+
+.sobre {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 35px;
+    align-items: center;
+}
+
+.foto-volei {
+    width: 100%;
+    max-width: 260px;
+    aspect-ratio: 9 / 16;
+    object-fit: cover;
+    border: 1px solid #39dfff;
+}
+
+/* CARDS E VÔLEI */
+.card {
+    padding: 25px;
+    margin-top: 20px;
+    border: 1px solid #315465;
+    background: linear-gradient(130deg, #153e50, #101d27);
+}
+
+.posicoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.posicoes span {
+    color: #39dfff;
+    padding: 8px 12px;
+    border: 1px solid #39dfff;
+    font-size: 10px;
+}
+
+.projeto {
+    position: relative;
+    min-height: 180px;
+}
+
+.projeto h3 {
+    margin: 12px 0;
+    font-size: 28px;
+}
+
+.projeto-numero {
+    position: absolute;
+    right: 25px;
+    bottom: 20px;
+    color: #39dfff;
+    font-size: 35px;
+}
+
+/* CONTATO */
+.contatos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin: 25px 0;
+}
+
+.contatos a {
+    padding: 20px;
+    background: #101d27;
+    border: 1px solid #315465;
+    color: white;
+    text-decoration: none;
+}
+
+.contatos a:hover {
+    border-color: #39dfff;
+    color: #39dfff;
+}
+
+/* ANIMAÇÃO */
+@keyframes entrada {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* CELULAR */
+@media (max-width: 768px) {
+    header, footer {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .sobre {
+        grid-template-columns: 1fr;
+    }
+
+    .foto-volei {
+        max-width: 230px;
+    }
+
+    .contatos {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+/* IMPRESSÃO */
+@media print {
+    header, footer, .botao, .status {
+        display: none;
+    }
+
+    body {
+        background: white;
+        color: black;
+    }
+
+    section {
+        padding: 20px;
+        break-inside: avoid;
+    }
+
+    p {
+        color: black;
+    }
+}
