@@ -1,5 +1,6 @@
 
 /* CONFIGURAÇÃO GERAL */
+/* Remove os espaçamentos padrões do navegador e permite uma rolagem suave entre as seções. */
 * {
     margin: 0;
     padding: 0;
@@ -7,16 +8,19 @@
     scroll-behavior: smooth;
 }
 
+/* Define o fundo escuro, a cor padrão dos textos e a fonte principal do site. */
 body {
     background: #070a0e;
     color: white;
     font-family: 'Space Grotesk', sans-serif;
 }
 
+/* Define o espaçamento interno de todas as seções. */
 section {
     padding: 60px 10%;
 }
 
+/* Configura a aparência dos parágrafos, incluindo cor, espaçamento entre linhas e largura máxima. */
 p {
     color: #aab9c3;
     line-height: 1.7;
@@ -24,19 +28,23 @@ p {
     max-width: 650px;
 }
 
+/* Utiliza a fonte Orbitron nos títulos para dar uma identidade visual diferente. */
 h2, h3 {
     font-family: 'Orbitron', sans-serif;
 }
 
+/* Define o tamanho e o espaçamento dos títulos principais. */
 h2 {
     font-size: 30px;
     margin: 25px 0;
 }
 
+/* Destaca algumas palavras dos títulos usando a cor azul. */
 h2 span {
     color: #39dfff;
 }
 
+/* Estiliza os pequenos textos de identificação das seções. */
 .numero, .legenda {
     color: #39dfff;
     font-size: 11px;
@@ -44,6 +52,7 @@ h2 span {
 }
 
 /* MENU */
+/* Organiza os elementos do cabeçalho e rodapé usando Flexbox. */
 header, footer {
     background: #090e14;
     padding: 15px 7%;
@@ -53,32 +62,38 @@ header, footer {
     gap: 15px;
 }
 
+/* Define o tamanho da logo e mantém sua proporção original. */
 .logo {
     width: 100px;
     height: 45px;
     object-fit: contain;
 }
 
+/* Coloca os links do menu lado a lado com um espaço entre eles. */
 nav {
     display: flex;
     gap: 20px;
 }
 
+/* Define a cor branca e remove o sublinhado dos links. */
 nav a, footer a {
     color: white;
     text-decoration: none;
 }
 
+/* Muda a cor dos links quando o mouse passa por cima. */
 nav a:hover, footer a:hover {
     color: #39dfff;
 }
 
+/* Estiliza o aviso de disponibilidade no cabeçalho. */
 .status {
     color: #39dfff;
     font-size: 10px;
 }
 
 /* APRESENTAÇÃO */
+/* Configura a primeira seção, centraliza o conteúdo e cria um efeito de brilho no fundo. */
 #inicio {
     min-height: 550px;
     display: flex;
@@ -87,10 +102,12 @@ nav a:hover, footer a:hover {
     animation: entrada 1s;
 }
 
+/* Faz o conteúdo de texto ocupar toda a largura disponível. */
 .inicio-texto {
     width: 100%;
 }
 
+/* Usa Flexbox para alinhar as imagens dos nomes lado a lado. */
 .nomes {
     display: flex;
     align-items: center;
@@ -99,12 +116,14 @@ nav a:hover, footer a:hover {
     margin: 20px 0;
 }
 
+/* Ajusta o tamanho das imagens e mantém suas proporções. */
 .nomes img {
     width: 48%;
     height: auto;
     object-fit: contain;
 }
 
+/* Cria o estilo padrão dos botões e links que possuem essa classe. */
 .botao {
     display: inline-block;
     padding: 12px 20px;
@@ -117,18 +136,21 @@ nav a:hover, footer a:hover {
     font-weight: bold;
 }
 
+/* Cria um efeito visual quando o mouse passa por cima do botão. */
 .botao:hover {
     background: white;
     transform: translateY(-3px);
 }
 
 /* SOBRE MIM */
+/* Diferencia o fundo de algumas seções e adiciona bordas para separar o conteúdo. */
 .bloco {
     background: #0d151d;
     border-top: 1px solid #263642;
     border-bottom: 1px solid #263642;
 }
 
+/* Utiliza CSS Grid para dividir o conteúdo em duas colunas, uma para o texto e outra para a foto. */
 .sobre {
     display: grid;
     grid-template-columns: 1.5fr 1fr;
@@ -136,6 +158,7 @@ nav a:hover, footer a:hover {
     align-items: center;
 }
 
+/* Define o tamanho da foto e utiliza object-fit para preencher o espaço sem distorcer a imagem. */
 .foto-volei {
     width: 100%;
     max-width: 260px;
@@ -145,6 +168,7 @@ nav a:hover, footer a:hover {
 }
 
 /* CARDS E VÔLEI */
+/* Cria os cards com espaçamento interno, borda e fundo em degradê. */
 .card {
     padding: 25px;
     margin-top: 20px;
@@ -152,12 +176,14 @@ nav a:hover, footer a:hover {
     background: linear-gradient(130deg, #153e50, #101d27);
 }
 
+/* Organiza as posições do vôlei usando Flexbox e permite que elas quebrem de linha. */
 .posicoes {
     display: flex;
     flex-wrap: wrap;
     gap: 10px;
 }
 
+/* Estiliza cada posição do vôlei como uma pequena etiqueta. */
 .posicoes span {
     color: #39dfff;
     padding: 8px 12px;
@@ -165,16 +191,19 @@ nav a:hover, footer a:hover {
     font-size: 10px;
 }
 
+/* Permite posicionar o número do projeto em relação ao próprio card. */
 .projeto {
     position: relative;
     min-height: 180px;
 }
 
+/* Define o tamanho e o espaçamento do título do projeto. */
 .projeto h3 {
     margin: 12px 0;
     font-size: 28px;
 }
 
+/* Posiciona o número do projeto no canto inferior direito do card. */
 .projeto-numero {
     position: absolute;
     right: 25px;
@@ -184,6 +213,7 @@ nav a:hover, footer a:hover {
 }
 
 /* CONTATO */
+/* Utiliza CSS Grid para organizar os contatos em três colunas. */
 .contatos {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -191,6 +221,7 @@ nav a:hover, footer a:hover {
     margin: 25px 0;
 }
 
+/* Define o visual dos links de contato, criando um fundo e uma borda para cada um. */
 .contatos a {
     padding: 20px;
     background: #101d27;
@@ -199,12 +230,14 @@ nav a:hover, footer a:hover {
     text-decoration: none;
 }
 
+/* Destaca os contatos quando o mouse passa por cima. */
 .contatos a:hover {
     border-color: #39dfff;
     color: #39dfff;
 }
 
 /* ANIMAÇÃO */
+/* Cria uma animação de entrada, fazendo o conteúdo aparecer enquanto sobe um pouco. */
 @keyframes entrada {
     from {
         opacity: 0;
@@ -218,46 +251,57 @@ nav a:hover, footer a:hover {
 }
 
 /* CELULAR */
+/* Essas configurações são aplicadas quando a largura da tela é de até 768 pixels. */
 @media (max-width: 768px) {
+    /* Permite que os elementos do cabeçalho e rodapé se reorganizem em telas menores. */
     header, footer {
         flex-wrap: wrap;
         justify-content: center;
     }
 
+    /* Centraliza os links do menu e permite que eles ocupem mais de uma linha. */
     nav {
         flex-wrap: wrap;
         justify-content: center;
     }
 
+    /* Coloca o texto e a foto um embaixo do outro no celular. */
     .sobre {
         grid-template-columns: 1fr;
     }
 
+    /* Reduz o tamanho máximo da foto em telas menores. */
     .foto-volei {
         max-width: 230px;
     }
 
+    /* Muda os contatos para duas colunas no celular. */
     .contatos {
         grid-template-columns: 1fr 1fr;
     }
 }
 
 /* IMPRESSÃO */
+/* Define como o portfólio deve aparecer quando for impresso ou salvo em PDF. */
 @media print {
+    /* Esconde elementos que não precisam aparecer no documento impresso. */
     header, footer, .botao, .status {
         display: none;
     }
 
+    /* Troca o fundo e a cor do texto para facilitar a impressão. */
     body {
         background: white;
         color: black;
     }
 
+    /* Reduz os espaçamentos e evita dividir uma seção entre páginas. */
     section {
         padding: 20px;
         break-inside: avoid;
     }
 
+    /* Deixa os parágrafos pretos para melhorar a leitura no papel. */
     p {
         color: black;
     }
